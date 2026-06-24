@@ -9,3 +9,5 @@ env/
 data/processed/
 
 models/
+
+anaconda_projects/
